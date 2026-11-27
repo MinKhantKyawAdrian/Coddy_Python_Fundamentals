@@ -1,0 +1,13 @@
+temperature = int(input("Enter temperature: ")) 
+weather = "unset"
+
+if temperature < 0:
+    weather = 'Freezing'
+elif temperature >= 0 and temperature <= 15:
+    weather = 'Cold'
+elif temperature >= 16 and temperature <= 25:
+    weather = 'Mild'
+else:
+    weather = 'Hot'
+
+print(f"weather = {weather}")
