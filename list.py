@@ -52,3 +52,18 @@ def sum_elements(lst):
 
 sum_elements(lst)
 print()
+
+#combine and filter funtion
+lst = [1, 5, 3, 8, 2, 7, 4, 6]
+threshold = 4
+
+def combine_and_filter(lst, threshold):
+    filtered = []
+    for i in range(len(lst)):
+        if lst[i] > threshold:
+            filtered.append(lst[i])
+    filtered.sort()
+    return filtered
+
+print(combine_and_filter(lst, threshold))
+print()
