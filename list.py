@@ -1,4 +1,4 @@
-#list methods
+print("list methods")
 lst1 = [9, 8, 7, 6, 5]
 lst2 = [4, 3, 2, 1]
 
@@ -16,11 +16,10 @@ def merge(lst1, lst2):
 merge(lst1, lst2)
 print()
 
-#Product list
+print("Product list")
 lst = [1, 2, 3]
 
 def prod(lst):
-    # Write code here
     prod = 1
     for element in lst:
         prod *= element
@@ -29,7 +28,7 @@ def prod(lst):
 prod(lst)
 print()
 
-#Reverse list
+print("Reverse list")
 lst = [1, 2, 3]
 
 def reverse(lst):
@@ -41,7 +40,7 @@ def reverse(lst):
 reverse(lst)
 print()
 
-#sum_elements funtion
+print("sum_elements funtion")
 lst = [1, 2, 3, 4, 5]
 
 def sum_elements(lst):
@@ -53,7 +52,7 @@ def sum_elements(lst):
 sum_elements(lst)
 print()
 
-#combine and filter funtion
+print("combine and filter funtion")
 lst = [1, 5, 3, 8, 2, 7, 4, 6]
 threshold = 4
 

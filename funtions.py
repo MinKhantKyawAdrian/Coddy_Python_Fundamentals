@@ -1,4 +1,4 @@
-#square funtion
+print("square funtion")
 def square_number(n):
     return (n * n)
 
@@ -8,7 +8,7 @@ result = square_number(input_num)
 print(f"The square of {input_num} is: {result}")
 print()
 
-#rectangle area function
+print("rectangle area function")
 def calculate_area(length, width):
     return length * width
 
@@ -18,7 +18,7 @@ width = float(input("Enter a width: "))
 print("the area of a rectangle:", calculate_area(length, width))
 print()
 
-#cube funtion
+print("cube funtion")
 def cube_number(n):
     return n ** 3
 
@@ -27,7 +27,7 @@ result = cube_number(input_num)
 print(f"The cube of {input_num} is: {result}")
 print()
 
-#sigma function
+print("sigma function")
 def sigma(n):
     sum = 0
     for i in range(1, n + 1):
@@ -38,7 +38,7 @@ num = int(input("Enter an Integer: "))
 sigma(num)
 print()
 
-#FizzBuzz funtion
+print("FizzBuzz funtion")
 print("Welcome to FizzBuzz!")
 
 def fizzbuzz(num):
