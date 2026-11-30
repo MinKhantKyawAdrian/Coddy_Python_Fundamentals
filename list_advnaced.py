@@ -18,3 +18,24 @@ slice3= lst[len(lst)//2::2]
 print(slice1)
 print(slice2)
 print(slice3)
+print()
+
+print("Sequence Operators")
+def create_pattern(numbers, repeats):
+    
+    combine = (numbers + numbers)
+    multiple = combine * repeats
+    return multiple
+
+print(create_pattern([1, 2, 3], 2))
+
+print("Member ship(in, not in)")
+lst1 = ['1', '2', '3', '4', '5']
+lst2 = ['2', '4', '6']
+new_lst = []
+
+for num in lst1:
+    if num not in lst2:
+        new_lst.append(num)
+
+print(new_lst)
