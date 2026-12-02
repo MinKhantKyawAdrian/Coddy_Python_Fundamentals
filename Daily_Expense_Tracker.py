@@ -13,10 +13,12 @@ Total = 0
 
 while True: 
     choice = input("Enter your choice: " ) 
+    # 1. Add a new expense
     if choice == "1":
         amount = float(input("Enter expense: "))
         expenses.append(amount)
         print("Expense added successfully!")
+    # 2. View all expenses
     elif choice == "2":
         if len(expenses) == 0:
              print("No expenses recorded yet.")
@@ -24,6 +26,7 @@ while True:
              print("Your expenses:")
              for i in range(len(expenses)):
                 print(f"{i + 1}. {expenses[i]}")
+    # 3. Calculate total and average expense
     elif choice == "3":
         if len(expenses) == 0:
               print("No expenses recorded yet.")
@@ -33,9 +36,11 @@ while True:
                 average = Total / len(expenses)
             print("Total expenses:", Total)
             print("Average expense:", average)
+    # 4. Clear all expenses
     elif choice == "4":
          expenses = []
-         print("All expenses cleared.")   
+         print("All expenses cleared.")  
+    # 5. Exit""")
     elif choice == "5":
             print("Exiting the Daily Expense Tracker. Goodbye!")
             break
