@@ -39,3 +39,58 @@ for num in lst1:
         new_lst.append(num)
 
 print(new_lst)
+print()
+
+list = ['1', '2', '3', '4', '5']
+list1 = ['1', '2', '3', '4']
+
+if len(list) >= 5:
+    print((list[:2] + list[-2:]))
+elif len(list) < 5:
+    print([list[0], list[-1]])
+
+if len(list1) >= 5:
+    print((list1[:2] + list1[-2:]))
+elif len(list1) < 5:
+    print([list1[0], list1[-1]])
+print()
+
+original_list = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15']
+list1 = original_list[2::4]
+list2 = original_list[2:-2]
+list3 = original_list[::-2]
+list4 = original_list[:3] + original_list[-3:]
+
+
+print("List 1:", list1)
+print("List 2:", list2)
+print("List 3:", list3)
+print("List 4:", list4)
+print()
+
+numbers = ['1', '2', '3']
+
+reversed_numbers = numbers[::-1]
+step1 = numbers + reversed_numbers
+step2 = [numbers[0]] + step1 + [numbers[-1]]
+step3 = step2 * 2
+print(step3)
+print()
+
+print("Not mutual friend funtion")
+list1 = ["John", "Emma", "Mike", "Sarah"]
+list2 = ["Emma", "Tom", "Sarah", "Peter"]
+
+list3= []
+
+def not_mutual_friends(list1, list2):
+    for friend in list1:
+        if friend not in list2:
+            list3.append(friend)
+    for friend in list2:
+        if friend not in list1:
+            list3.append(friend)
+
+    print(list3)
+         
+not_mutual_friends(list1, list2)
