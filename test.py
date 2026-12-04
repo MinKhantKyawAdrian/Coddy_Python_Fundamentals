@@ -1,5 +1,20 @@
-name1 = input()  # Reads "Alice"
-name2 = input()  # Reads "Bob"
-name3 = input()  # CRASH! No data left -> Raises EOFError
+prices = input().split(",") # Example: 10,25,5,15
+for i in range(len(prices)):
+    prices[i] = int(prices[i])
+items = input().split(",") # Example: hammer,saw,nails,brush
+budget_per_item = int(input()) # Example: 12
+print(prices)
+affordable_items = []
+cant_afford = 0
+total_needed = 0
 
-print(f"Hello, {name1}, {name2}, and {name3}!")
+for i in range(len(prices)):
+    if prices[i] <= budget_per_item:
+        affordable_items.append(items[i])
+        total_needed += prices[i]
+    else:
+        cant_afford += 1
+
+print("Can buy:", affordable_items)
+print("Total budget needed:", total_needed)
+print("Can't afford:", cant_afford)
